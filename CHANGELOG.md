@@ -2,6 +2,12 @@
 
 Číslovanie M.N.W: M.N = verzia brand a dizajn manuálu, W = verzia webu pre daný manuál.
 
+## 1.4.0 – 26. 12. 2026 (manuál 1.4)
+- Technické vydanie: pravidlá, farby, logo ani vzhľad sa nemenia.
+- Oprava: v prehľade verzií na konci manuálu je správny odkaz na stranu Zaoblenie rohov (strana 22).
+- Oprava na mobile: tabuľka odporúčaných šírok loga, tlačidlá Kopírovať v sekcii Farby a ukážka v sekcii Nesprávne použitie sa už neorezávajú.
+- PDF manuálu: files/synaptec-brand-dizajn-manual-v1.4.pdf (v1.3 už web neodkazuje).
+
 ## 1.3.0 – 26. 11. 2026 (manuál 1.3)
 - Manuál 1.3: zaoblené rohy podľa škály radius-xs/sm/md/lg/full, nová strana Zaoblenie rohov (kapitola 02).
 - Nová ikona v kruhu, štítky a tlačidlá v tvare kapsuly; obsahový slajd a príspevok na LinkedIn so zaoblenými kartami a panelom.
