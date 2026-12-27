@@ -2,6 +2,17 @@
 
 Číslovanie M.N.W: M.N = verzia brand a dizajn manuálu, W = verzia webu pre daný manuál.
 
+## 1.5.0 – 27. 12. 2026 (manuál 1.5)
+- Manuál 1.5: nové strany Sieť spojení – motív v pohybe, Čo platí pre ktoré médium, Weby a aplikácie. Strana Sociálne siete a web je rozdelená.
+- Logo s názvom produktu: nová strana s predvolenou podobou (logo, linka, názov) a pravidlami pre aplikáciu po prihlásení.
+- Placeholdery namiesto fotiek (portrét, 4 : 3, 16 : 9) v sekcii Na stiahnutie.
+- Weby a aplikácie: voľba písma podľa projektu, výnimky zo zaoblenia, tlačidlá na svetlej a tmavej ploche, úvodný panel v dvoch podobách.
+- Biely text na Zelenej len od 24 px, tučne od 19 px; tlačidlá s menším textom sú v Zelenej tmavej (WCAG AA).
+- Favicon pre tmavý režim: favicon.svg prepína farbu sám, nové súbory favicon-tmavy-32.png a favicon-tmavy-16.png.
+- Oprava: dlaždica „Nedávajte logo na rušivé pozadie“ v sekcii Nesprávne použitie.
+- Web: drobné sivé popisky majú vyšší kontrast, položky navigácie majú viditeľný fokus.
+- PDF manuálu: files/synaptec-brand-dizajn-manual-v1.5.pdf (v1.4 už web neodkazuje).
+
 ## 1.4.0 – 26. 12. 2026 (manuál 1.4)
 - Technické vydanie: pravidlá, farby, logo ani vzhľad sa nemenia.
 - Oprava: v prehľade verzií na konci manuálu je správny odkaz na stranu Zaoblenie rohov (strana 22).
