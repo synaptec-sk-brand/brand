@@ -2,6 +2,10 @@
 
 Číslovanie M.N.W: M.N = verzia brand a dizajn manuálu, W = verzia webu pre daný manuál.
 
+## 1.5.1 – 27. 12. 2026 (manuál 1.5)
+- Oprava na mobile: v tabuľke Čo platí pre ktoré médium sa text pri položke Písmo (riadky Weby a Aplikácie a produkty) už nezalamuje pod popis.
+- Obsah manuálu, PDF ani súbory na stiahnutie sa nemenia.
+
 ## 1.5.0 – 27. 12. 2026 (manuál 1.5)
 - Manuál 1.5: nové strany Sieť spojení – motív v pohybe, Čo platí pre ktoré médium, Weby a aplikácie. Strana Sociálne siete a web je rozdelená.
 - Logo s názvom produktu: nová strana s predvolenou podobou (logo, linka, názov) a pravidlami pre aplikáciu po prihlásení.
